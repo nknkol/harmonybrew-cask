@@ -1,14 +1,13 @@
 class Antigravity < Formula
   desc "Google Antigravity agentic coding CLI"
   homepage "https://antigravity.google/docs/cli"
-  url "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.4/agy_cli_linux_arm64.tar.gz"
-  sha256 "aa8870d1b93b646ed52fd0862752b3ec8c5e91afd22d943eb2a9a0b0671fd939"
-  version "1.5.4"
-  revision 1
+  url "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.20/agy_cli_linux_arm64.tar.gz"
+  sha256 "561694715657ff8d3e790fd723de0a5e8be624e95f8b839f171cbafdf334ab9b"
+  version "1.5.20"
 
   bottle do
     root_url "https://github.com/nknkol/harmonybrew-cask/releases/download/bottles%2Fantigravity"
-    sha256 cellar: :any_skip_relocation, arm64_ohos: "7debe3e202e074ca0038706040f5cad7278ad98dc183f180b1dbbe1df8031a9c"
+    sha256 cellar: :any_skip_relocation, arm64_ohos: "41f1f4c5db01237d0cb65dd87cbce8e952b986890ca53d83d9f69ebb3bb526ad"
   end
 
   depends_on "nknkol/cask/binary-sign-tool" => :build

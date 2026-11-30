@@ -39,11 +39,11 @@ brew install nknkol/cask/binary-sign-tool
 
 ```text
 Formula/
-├── antigravity.rb                ← 当前最新版 (1.5.4_1)
+├── antigravity.rb                ← 当前最新版 (1.5.20)
 └── ...
 Archive/
 ├── Formula/
-│   ├── antigravity@1.5.2.rb      ← 历史版本归档
+│   ├── antigravity@1.5.4.rb      ← 历史版本归档
 │   ├── deepseek-harness.rb       ← 已被 harmonybrew/core 接管归档
 │   └── ...
 └── patches/                      ← 归档配方对应的专属补丁
@@ -121,11 +121,11 @@ Pinned historical versions (`<name>@<version>.rb`) and retired formulae taken ov
 
 ```text
 Formula/
-├── antigravity.rb                ← Latest (1.5.4_1)
+├── antigravity.rb                ← Latest (1.5.20)
 └── ...
 Archive/
 ├── Formula/
-│   ├── antigravity@1.5.2.rb      ← Archived version
+│   ├── antigravity@1.5.4.rb      ← Archived version
 │   ├── deepseek-harness.rb       ← Retired (in harmonybrew/core)
 │   └── ...
 └── patches/                      ← Patches for archived formulae
