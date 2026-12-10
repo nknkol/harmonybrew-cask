@@ -1,9 +1,9 @@
 class Hapin < Formula
   desc "HarmonyOS PC HAP/.app signing, install/uninstall and multi-account CLI tool"
   homepage "https://gitcode.com/autoend/hapin"
-  url "https://api.gitcode.com/api/v5/repos/autoend/hapin/raw/hapin-0.1.0-aarch64.tar.gz?ref=dist"
-  version "0.1.0"
-  sha256 "58850c94af6259a0d1015d2ddd61760feb69c5dd800f9c199d8c17af9d5a0fbe"
+  url "https://api.gitcode.com/api/v5/repos/autoend/hapin/raw/hapin-0.1.1-aarch64.tar.gz?ref=dist"
+  version "0.1.1"
+  sha256 "674f48e3fe337779db177ba53ed473a272ae83bba6d622b5a985ed4780624bc7"
   license "Apache-2.0"
 
   skip_clean "libexec/hapin-cli-aarch64"
